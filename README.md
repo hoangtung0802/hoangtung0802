@@ -1,6 +1,6 @@
 # Hoàng Tùng
 
-Lập trình viên Flutter (Android, iOS, web), đang mở rộng sang backend NestJS.
+Developer
 
 Từ tháng 7/2025 tôi phát triển **ALOBO**, nền tảng đặt sân và quản lý sân thể thao: app chủ sân, app người chơi và app trung tâm đào tạo. Từ tháng 12/2026 tôi viết thêm API cho chính các tính năng mình làm.
 

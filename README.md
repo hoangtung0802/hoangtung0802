@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/hero-m.svg">
-  <img src="assets/hero.svg" width="100%" alt="Hoàng Tùng. Lập trình viên Flutter cho Android, iOS và web; viết API NestJS từ tháng 12/2026.">
+  <img src="assets/hero.svg" width="100%" alt="Hoàng Tùng, Developer. Frontend và backend tại ALOBO, từ tháng 7/2025.">
 </picture>
 
 Tôi phát triển **ALOBO**, nền tảng đặt sân và quản lý sân thể thao, từ tháng 7/2025: app chủ sân, app người chơi và app trung tâm đào tạo. Từ tháng 12/2026 tôi viết thêm API cho chính các tính năng mình làm.
